@@ -1544,6 +1544,7 @@ if TYPE_CHECKING:
     from .llms.github_copilot.embedding.transformation import GithubCopilotEmbeddingConfig as GithubCopilotEmbeddingConfig
     from .llms.chatgpt.chat.transformation import ChatGPTConfig as ChatGPTConfig
     from .llms.chatgpt.responses.transformation import ChatGPTResponsesAPIConfig as ChatGPTResponsesAPIConfig
+    from .llms.vertex_ai.gemini.responses.transformation import GeminiResponsesAPIConfig as GeminiResponsesAPIConfig
     from .llms.gigachat.chat.transformation import GigaChatConfig as GigaChatConfig
     from .llms.gigachat.embedding.transformation import GigaChatEmbeddingConfig as GigaChatEmbeddingConfig
     from .llms.nebius.chat.transformation import NebiusConfig as NebiusConfig
