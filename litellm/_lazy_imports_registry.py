@@ -291,6 +291,7 @@ LLM_CONFIG_NAMES = (
     "GithubCopilotResponsesAPIConfig",
     "ChatGPTConfig",
     "ChatGPTResponsesAPIConfig",
+    "GeminiResponsesAPIConfig",
     "ManusResponsesAPIConfig",
     "GithubCopilotEmbeddingConfig",
     "NebiusConfig",
@@ -1102,6 +1103,10 @@ _LLM_CONFIGS_IMPORT_MAP = {
     "ChatGPTResponsesAPIConfig": (
         ".llms.chatgpt.responses.transformation",
         "ChatGPTResponsesAPIConfig",
+    ),
+    "GeminiResponsesAPIConfig": (
+        ".llms.vertex_ai.gemini.responses.transformation",
+        "GeminiResponsesAPIConfig",
     ),
     "NebiusConfig": (".llms.nebius.chat.transformation", "NebiusConfig"),
     "WandbConfig": (".llms.wandb.chat.transformation", "WandbConfig"),
